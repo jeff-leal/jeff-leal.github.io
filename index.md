@@ -15,8 +15,8 @@ Before coming to Rochester, I received my M.A. in political science and my B.A. 
 
 ### Publications
 
- [Anderson Frey](https://www.andersonfrey.com/) & Jefferson Leal. "When Crisis Hits, Does Experience Matter? Evidence from COVID-19 Vaccination" [PDF](/assets/files/frey_leal_crisis_experience.pdf){: .pub-link}<br>
- *Forthcoming at the British Journal of Political Science*
+ [Anderson Frey](https://www.andersonfrey.com/) & Jefferson Leal. "When Crisis Hits, Does Experience Matter? Evidence from COVID-19 Vaccination" [PDF](/assets/files/frey_leal_crisis_experience.pdf){: .pub-link} [Publisher](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/18E7417DB1C3791A614F5C30B7453B0D/S000712342610204Xa.pdf/when-crisis-hits-does-experience-matter-evidence-from-covid-19-vaccination.pdf){: .pub-link}<br>
+ *British Journal of Political Science*
 <details>
   <summary>Abstract</summary>
   Politicians often highlight prior office experience to appeal to voters, who seem to value this attribute. However, the role of political experience in determining actual policy outcomes remains overlooked by the literature, particularly during times of crisis when experience becomes uniquely salient to the electorate. This article examines how political experience affects policy implementation during a crisis using data on COVID-19 vaccinations across Brazilian municipalities in 2021. The findings show that vaccination rates were 12 p.p. higher in cities governed by incumbent mayors reelected in November 2020—who already had extensive experience managing the pandemic—compared to cities that elected newcomers. These effects cannot be attributed to bureaucratic turnover or differences in reelection incentives. They are also concentrated in municipalities severely affected by the pandemic earlier in 2020, supporting the argument that early crisis management experience, through learning-by-doing, significantly enhanced mayors’ performance during the vaccine rollout.
